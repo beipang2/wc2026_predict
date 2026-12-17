@@ -1,428 +1,275 @@
 {
   "simulations": 50000,
   "teams": {
-    "KOR": {
-      "name": "South Korea",
-      "group": "A",
-      "p_3rd": 19.8,
-      "p_wildcard_given_3rd": 76.7,
-      "p_wildcard": 15.2,
-      "xpts_when_3rd": 3.35,
-      "xgd_when_3rd": -0.66
-    },
-    "SUI": {
-      "name": "Switzerland",
-      "group": "B",
-      "p_3rd": 20.9,
-      "p_wildcard_given_3rd": 76.8,
-      "p_wildcard": 16.0,
-      "xpts_when_3rd": 3.33,
-      "xgd_when_3rd": -0.72
-    },
-    "MAR": {
-      "name": "Morocco",
-      "group": "C",
-      "p_3rd": 29.9,
-      "p_wildcard_given_3rd": 69.7,
-      "p_wildcard": 20.8,
-      "xpts_when_3rd": 3.23,
-      "xgd_when_3rd": -1.12
-    },
-    "USA": {
-      "name": "United States",
-      "group": "D",
-      "p_3rd": 25.0,
-      "p_wildcard_given_3rd": 73.4,
-      "p_wildcard": 18.3,
-      "xpts_when_3rd": 3.26,
-      "xgd_when_3rd": -0.96
-    },
-    "ECU": {
-      "name": "Ecuador",
-      "group": "E",
-      "p_3rd": 38.4,
-      "p_wildcard_given_3rd": 72.2,
-      "p_wildcard": 27.7,
-      "xpts_when_3rd": 3.31,
-      "xgd_when_3rd": -0.97
-    },
-    "TUN": {
-      "name": "Tunisia",
-      "group": "F",
-      "p_3rd": 29.9,
-      "p_wildcard_given_3rd": 67.5,
-      "p_wildcard": 20.2,
-      "xpts_when_3rd": 3.19,
-      "xgd_when_3rd": -1.34
-    },
-    "EGY": {
-      "name": "Egypt",
-      "group": "G",
-      "p_3rd": 29.9,
-      "p_wildcard_given_3rd": 65.3,
-      "p_wildcard": 19.5,
-      "xpts_when_3rd": 3.14,
-      "xgd_when_3rd": -1.34
-    },
-    "ESP": {
-      "name": "Spain",
-      "group": "H",
-      "p_3rd": 10.0,
-      "p_wildcard_given_3rd": 83.7,
-      "p_wildcard": 8.3,
-      "xpts_when_3rd": 3.48,
-      "xgd_when_3rd": -0.08
-    },
-    "SEN": {
-      "name": "Senegal",
-      "group": "I",
-      "p_3rd": 33.5,
-      "p_wildcard_given_3rd": 68.4,
-      "p_wildcard": 22.9,
-      "xpts_when_3rd": 3.22,
-      "xgd_when_3rd": -1.24
-    },
-    "AUT": {
-      "name": "Austria",
-      "group": "J",
-      "p_3rd": 28.0,
-      "p_wildcard_given_3rd": 66.3,
-      "p_wildcard": 18.5,
-      "xpts_when_3rd": 3.15,
-      "xgd_when_3rd": -1.3
-    },
-    "COD": {
-      "name": "DR Congo",
-      "group": "K",
-      "p_3rd": 35.7,
-      "p_wildcard_given_3rd": 52.3,
-      "p_wildcard": 18.6,
-      "xpts_when_3rd": 2.98,
-      "xgd_when_3rd": -2.18
-    },
-    "PAN": {
-      "name": "Panama",
-      "group": "L",
-      "p_3rd": 32.7,
-      "p_wildcard_given_3rd": 49.3,
-      "p_wildcard": 16.1,
-      "xpts_when_3rd": 2.93,
-      "xgd_when_3rd": -2.33
-    },
-    "MEX": {
-      "name": "Mexico",
-      "group": "A",
-      "p_3rd": 18.4,
-      "p_wildcard_given_3rd": 78.3,
-      "p_wildcard": 14.4,
-      "xpts_when_3rd": 3.36,
-      "xgd_when_3rd": -0.56
-    },
-    "QAT": {
-      "name": "Qatar",
-      "group": "B",
-      "p_3rd": 28.3,
-      "p_wildcard_given_3rd": 67.7,
-      "p_wildcard": 19.1,
-      "xpts_when_3rd": 3.19,
-      "xgd_when_3rd": -1.28
-    },
-    "HAI": {
-      "name": "Haiti",
-      "group": "C",
-      "p_3rd": 27.2,
-      "p_wildcard_given_3rd": 61.4,
-      "p_wildcard": 16.7,
-      "xpts_when_3rd": 3.09,
-      "xgd_when_3rd": -1.55
-    },
-    "TUR": {
-      "name": "Turkey",
-      "group": "D",
-      "p_3rd": 19.9,
-      "p_wildcard_given_3rd": 77.7,
-      "p_wildcard": 15.5,
-      "xpts_when_3rd": 3.35,
-      "xgd_when_3rd": -0.69
-    },
-    "NED": {
-      "name": "Netherlands",
-      "group": "F",
-      "p_3rd": 24.0,
-      "p_wildcard_given_3rd": 75.1,
-      "p_wildcard": 18.0,
-      "xpts_when_3rd": 3.29,
-      "xgd_when_3rd": -0.91
-    },
-    "NZL": {
-      "name": "New Zealand",
-      "group": "G",
-      "p_3rd": 29.9,
-      "p_wildcard_given_3rd": 58.3,
-      "p_wildcard": 17.4,
-      "xpts_when_3rd": 3.06,
-      "xgd_when_3rd": -1.61
-    },
-    "CPV": {
-      "name": "Cape Verde",
-      "group": "H",
-      "p_3rd": 38.5,
-      "p_wildcard_given_3rd": 61.8,
-      "p_wildcard": 23.8,
-      "xpts_when_3rd": 3.11,
-      "xgd_when_3rd": -1.53
-    },
-    "IRQ": {
-      "name": "Iraq",
-      "group": "I",
-      "p_3rd": 25.3,
-      "p_wildcard_given_3rd": 58.1,
-      "p_wildcard": 14.7,
-      "xpts_when_3rd": 3.07,
-      "xgd_when_3rd": -1.92
-    },
-    "JOR": {
-      "name": "Jordan",
-      "group": "J",
-      "p_3rd": 31.6,
-      "p_wildcard_given_3rd": 58.6,
-      "p_wildcard": 18.5,
-      "xpts_when_3rd": 3.05,
-      "xgd_when_3rd": -1.74
-    },
     "CZE": {
       "name": "Czechia",
       "group": "A",
-      "p_3rd": 34.4,
-      "p_wildcard_given_3rd": 65.6,
-      "p_wildcard": 22.6,
-      "xpts_when_3rd": 3.17,
-      "xgd_when_3rd": -1.31
+      "p_3rd": 33.3,
+      "p_wildcard_given_3rd": 66.0,
+      "p_wildcard": 22.0,
+      "xpts_when_3rd": 3.18,
+      "xgd_when_3rd": -1.28
     },
     "CAN": {
       "name": "Canada",
       "group": "B",
-      "p_3rd": 22.8,
-      "p_wildcard_given_3rd": 74.8,
-      "p_wildcard": 17.1,
-      "xpts_when_3rd": 3.31,
+      "p_3rd": 22.5,
+      "p_wildcard_given_3rd": 74.7,
+      "p_wildcard": 16.8,
+      "xpts_when_3rd": 3.3,
       "xgd_when_3rd": -0.82
     },
-    "SCO": {
-      "name": "Scotland",
+    "HAI": {
+      "name": "Haiti",
       "group": "C",
-      "p_3rd": 27.5,
-      "p_wildcard_given_3rd": 70.1,
-      "p_wildcard": 19.2,
-      "xpts_when_3rd": 3.22,
-      "xgd_when_3rd": -1.05
+      "p_3rd": 27.9,
+      "p_wildcard_given_3rd": 61.2,
+      "p_wildcard": 17.1,
+      "xpts_when_3rd": 3.1,
+      "xgd_when_3rd": -1.49
     },
-    "PAR": {
-      "name": "Paraguay",
+    "TUR": {
+      "name": "Turkey",
       "group": "D",
-      "p_3rd": 27.7,
-      "p_wildcard_given_3rd": 68.1,
-      "p_wildcard": 18.9,
-      "xpts_when_3rd": 3.19,
-      "xgd_when_3rd": -1.24
+      "p_3rd": 20.8,
+      "p_wildcard_given_3rd": 77.3,
+      "p_wildcard": 16.1,
+      "xpts_when_3rd": 3.34,
+      "xgd_when_3rd": -0.7
     },
     "GER": {
       "name": "Germany",
       "group": "E",
-      "p_3rd": 16.1,
-      "p_wildcard_given_3rd": 85.0,
-      "p_wildcard": 13.7,
-      "xpts_when_3rd": 3.55,
-      "xgd_when_3rd": -0.0
+      "p_3rd": 18.5,
+      "p_wildcard_given_3rd": 83.2,
+      "p_wildcard": 15.4,
+      "xpts_when_3rd": 3.53,
+      "xgd_when_3rd": -0.13
     },
-    "JPN": {
-      "name": "Japan",
+    "TUN": {
+      "name": "Tunisia",
       "group": "F",
-      "p_3rd": 17.0,
-      "p_wildcard_given_3rd": 79.4,
-      "p_wildcard": 13.5,
-      "xpts_when_3rd": 3.37,
-      "xgd_when_3rd": -0.59
+      "p_3rd": 29.6,
+      "p_wildcard_given_3rd": 64.2,
+      "p_wildcard": 19.0,
+      "xpts_when_3rd": 3.14,
+      "xgd_when_3rd": -1.51
     },
-    "FRA": {
-      "name": "France",
-      "group": "I",
-      "p_3rd": 15.3,
-      "p_wildcard_given_3rd": 81.7,
-      "p_wildcard": 12.5,
-      "xpts_when_3rd": 3.43,
-      "xgd_when_3rd": -0.41
-    },
-    "ARG": {
-      "name": "Argentina",
-      "group": "J",
-      "p_3rd": 8.6,
-      "p_wildcard_given_3rd": 84.8,
-      "p_wildcard": 7.3,
-      "xpts_when_3rd": 3.46,
-      "xgd_when_3rd": -0.15
-    },
-    "UZB": {
-      "name": "Uzbekistan",
-      "group": "K",
-      "p_3rd": 36.8,
-      "p_wildcard_given_3rd": 54.1,
-      "p_wildcard": 19.9,
-      "xpts_when_3rd": 3.0,
-      "xgd_when_3rd": -2.03
-    },
-    "GHA": {
-      "name": "Ghana",
-      "group": "L",
-      "p_3rd": 35.0,
-      "p_wildcard_given_3rd": 51.8,
-      "p_wildcard": 18.1,
-      "xpts_when_3rd": 2.98,
-      "xgd_when_3rd": -2.17
-    },
-    "RSA": {
-      "name": "South Africa",
-      "group": "A",
-      "p_3rd": 27.5,
-      "p_wildcard_given_3rd": 58.5,
-      "p_wildcard": 16.1,
+    "NZL": {
+      "name": "New Zealand",
+      "group": "G",
+      "p_3rd": 30.0,
+      "p_wildcard_given_3rd": 58.8,
+      "p_wildcard": 17.7,
       "xpts_when_3rd": 3.06,
-      "xgd_when_3rd": -1.8
+      "xgd_when_3rd": -1.63
+    },
+    "CPV": {
+      "name": "Cape Verde",
+      "group": "H",
+      "p_3rd": 38.8,
+      "p_wildcard_given_3rd": 59.5,
+      "p_wildcard": 23.1,
+      "xpts_when_3rd": 3.09,
+      "xgd_when_3rd": -1.64
+    },
+    "IRQ": {
+      "name": "Iraq",
+      "group": "I",
+      "p_3rd": 25.8,
+      "p_wildcard_given_3rd": 58.5,
+      "p_wildcard": 15.1,
+      "xpts_when_3rd": 3.07,
+      "xgd_when_3rd": -1.83
+    },
+    "JOR": {
+      "name": "Jordan",
+      "group": "J",
+      "p_3rd": 31.4,
+      "p_wildcard_given_3rd": 57.7,
+      "p_wildcard": 18.1,
+      "xpts_when_3rd": 3.04,
+      "xgd_when_3rd": -1.72
+    },
+    "COD": {
+      "name": "DR Congo",
+      "group": "K",
+      "p_3rd": 34.2,
+      "p_wildcard_given_3rd": 54.9,
+      "p_wildcard": 18.8,
+      "xpts_when_3rd": 3.03,
+      "xgd_when_3rd": -1.96
+    },
+    "PAN": {
+      "name": "Panama",
+      "group": "L",
+      "p_3rd": 32.3,
+      "p_wildcard_given_3rd": 51.4,
+      "p_wildcard": 16.6,
+      "xpts_when_3rd": 2.96,
+      "xgd_when_3rd": -2.18
+    },
+    "MEX": {
+      "name": "Mexico",
+      "group": "A",
+      "p_3rd": 18.0,
+      "p_wildcard_given_3rd": 78.2,
+      "p_wildcard": 14.1,
+      "xpts_when_3rd": 3.35,
+      "xgd_when_3rd": -0.55
+    },
+    "SUI": {
+      "name": "Switzerland",
+      "group": "B",
+      "p_3rd": 21.0,
+      "p_wildcard_given_3rd": 76.8,
+      "p_wildcard": 16.2,
+      "xpts_when_3rd": 3.32,
+      "xgd_when_3rd": -0.74
     },
     "BRA": {
       "name": "Brazil",
       "group": "C",
-      "p_3rd": 15.5,
-      "p_wildcard_given_3rd": 80.7,
+      "p_3rd": 15.6,
+      "p_wildcard_given_3rd": 80.0,
       "p_wildcard": 12.5,
-      "xpts_when_3rd": 3.41,
-      "xgd_when_3rd": -0.44
-    },
-    "SWE": {
-      "name": "Sweden",
-      "group": "F",
-      "p_3rd": 29.1,
-      "p_wildcard_given_3rd": 67.5,
-      "p_wildcard": 19.6,
-      "xpts_when_3rd": 3.18,
-      "xgd_when_3rd": -1.39
-    },
-    "BEL": {
-      "name": "Belgium",
-      "group": "G",
-      "p_3rd": 9.6,
-      "p_wildcard_given_3rd": 83.7,
-      "p_wildcard": 8.0,
-      "xpts_when_3rd": 3.46,
-      "xgd_when_3rd": -0.22
-    },
-    "ALG": {
-      "name": "Algeria",
-      "group": "J",
-      "p_3rd": 31.8,
-      "p_wildcard_given_3rd": 59.8,
-      "p_wildcard": 19.0,
-      "xpts_when_3rd": 3.08,
-      "xgd_when_3rd": -1.71
-    },
-    "NOR": {
-      "name": "Norway",
-      "group": "I",
-      "p_3rd": 26.0,
-      "p_wildcard_given_3rd": 74.2,
-      "p_wildcard": 19.3,
-      "xpts_when_3rd": 3.29,
-      "xgd_when_3rd": -0.91
-    },
-    "COL": {
-      "name": "Colombia",
-      "group": "K",
-      "p_3rd": 18.3,
-      "p_wildcard_given_3rd": 73.0,
-      "p_wildcard": 13.3,
-      "xpts_when_3rd": 3.26,
-      "xgd_when_3rd": -0.78
-    },
-    "IRN": {
-      "name": "Iran",
-      "group": "G",
-      "p_3rd": 30.6,
-      "p_wildcard_given_3rd": 64.8,
-      "p_wildcard": 19.8,
-      "xpts_when_3rd": 3.11,
-      "xgd_when_3rd": -1.37
-    },
-    "URU": {
-      "name": "Uruguay",
-      "group": "H",
-      "p_3rd": 24.6,
-      "p_wildcard_given_3rd": 72.4,
-      "p_wildcard": 17.8,
-      "xpts_when_3rd": 3.25,
-      "xgd_when_3rd": -0.92
-    },
-    "CRO": {
-      "name": "Croatia",
-      "group": "L",
-      "p_3rd": 28.7,
-      "p_wildcard_given_3rd": 60.6,
-      "p_wildcard": 17.4,
-      "xpts_when_3rd": 3.06,
-      "xgd_when_3rd": -1.63
+      "xpts_when_3rd": 3.4,
+      "xgd_when_3rd": -0.46
     },
     "AUS": {
       "name": "Australia",
       "group": "D",
-      "p_3rd": 27.4,
-      "p_wildcard_given_3rd": 71.3,
-      "p_wildcard": 19.5,
+      "p_3rd": 27.2,
+      "p_wildcard_given_3rd": 71.1,
+      "p_wildcard": 19.4,
       "xpts_when_3rd": 3.24,
-      "xgd_when_3rd": -1.14
+      "xgd_when_3rd": -1.11
     },
-    "POR": {
-      "name": "Portugal",
-      "group": "K",
-      "p_3rd": 9.2,
-      "p_wildcard_given_3rd": 82.3,
-      "p_wildcard": 7.6,
-      "xpts_when_3rd": 3.45,
-      "xgd_when_3rd": -0.17
-    },
-    "BIH": {
-      "name": "Bosnia & Herzegovina",
-      "group": "B",
-      "p_3rd": 28.0,
-      "p_wildcard_given_3rd": 68.4,
-      "p_wildcard": 19.2,
-      "xpts_when_3rd": 3.2,
-      "xgd_when_3rd": -1.2
-    },
-    "CIV": {
-      "name": "Ivory Coast",
+    "ECU": {
+      "name": "Ecuador",
       "group": "E",
-      "p_3rd": 30.4,
-      "p_wildcard_given_3rd": 76.4,
-      "p_wildcard": 23.2,
-      "xpts_when_3rd": 3.37,
-      "xgd_when_3rd": -0.66
+      "p_3rd": 37.5,
+      "p_wildcard_given_3rd": 72.0,
+      "p_wildcard": 27.0,
+      "xpts_when_3rd": 3.3,
+      "xgd_when_3rd": -0.92
+    },
+    "SWE": {
+      "name": "Sweden",
+      "group": "F",
+      "p_3rd": 30.5,
+      "p_wildcard_given_3rd": 66.1,
+      "p_wildcard": 20.2,
+      "xpts_when_3rd": 3.16,
+      "xgd_when_3rd": -1.4
+    },
+    "EGY": {
+      "name": "Egypt",
+      "group": "G",
+      "p_3rd": 30.1,
+      "p_wildcard_given_3rd": 65.0,
+      "p_wildcard": 19.5,
+      "xpts_when_3rd": 3.15,
+      "xgd_when_3rd": -1.36
     },
     "KSA": {
       "name": "Saudi Arabia",
       "group": "H",
-      "p_3rd": 26.9,
-      "p_wildcard_given_3rd": 52.0,
-      "p_wildcard": 14.0,
-      "xpts_when_3rd": 2.98,
-      "xgd_when_3rd": -2.26
+      "p_3rd": 28.7,
+      "p_wildcard_given_3rd": 52.8,
+      "p_wildcard": 15.1,
+      "xpts_when_3rd": 2.99,
+      "xgd_when_3rd": -2.15
     },
-    "ENG": {
-      "name": "England",
+    "ALG": {
+      "name": "Algeria",
+      "group": "J",
+      "p_3rd": 31.9,
+      "p_wildcard_given_3rd": 59.2,
+      "p_wildcard": 18.9,
+      "xpts_when_3rd": 3.07,
+      "xgd_when_3rd": -1.69
+    },
+    "POR": {
+      "name": "Portugal",
+      "group": "K",
+      "p_3rd": 9.3,
+      "p_wildcard_given_3rd": 81.8,
+      "p_wildcard": 7.6,
+      "xpts_when_3rd": 3.43,
+      "xgd_when_3rd": -0.2
+    },
+    "RSA": {
+      "name": "South Africa",
+      "group": "A",
+      "p_3rd": 27.9,
+      "p_wildcard_given_3rd": 58.8,
+      "p_wildcard": 16.4,
+      "xpts_when_3rd": 3.07,
+      "xgd_when_3rd": -1.74
+    },
+    "BIH": {
+      "name": "Bosnia & Herzegovina",
+      "group": "B",
+      "p_3rd": 28.3,
+      "p_wildcard_given_3rd": 68.3,
+      "p_wildcard": 19.3,
+      "xpts_when_3rd": 3.21,
+      "xgd_when_3rd": -1.18
+    },
+    "NED": {
+      "name": "Netherlands",
+      "group": "F",
+      "p_3rd": 22.9,
+      "p_wildcard_given_3rd": 75.2,
+      "p_wildcard": 17.2,
+      "xpts_when_3rd": 3.29,
+      "xgd_when_3rd": -0.84
+    },
+    "SEN": {
+      "name": "Senegal",
+      "group": "I",
+      "p_3rd": 32.2,
+      "p_wildcard_given_3rd": 69.3,
+      "p_wildcard": 22.3,
+      "xpts_when_3rd": 3.23,
+      "xgd_when_3rd": -1.2
+    },
+    "COL": {
+      "name": "Colombia",
+      "group": "K",
+      "p_3rd": 22.0,
+      "p_wildcard_given_3rd": 71.1,
+      "p_wildcard": 15.6,
+      "xpts_when_3rd": 3.23,
+      "xgd_when_3rd": -0.94
+    },
+    "GHA": {
+      "name": "Ghana",
       "group": "L",
-      "p_3rd": 3.6,
-      "p_wildcard_given_3rd": 88.3,
-      "p_wildcard": 3.2,
-      "xpts_when_3rd": 3.57,
-      "xgd_when_3rd": 0.3
+      "p_3rd": 34.8,
+      "p_wildcard_given_3rd": 53.5,
+      "p_wildcard": 18.6,
+      "xpts_when_3rd": 3.01,
+      "xgd_when_3rd": -2.03
+    },
+    "MAR": {
+      "name": "Morocco",
+      "group": "C",
+      "p_3rd": 27.7,
+      "p_wildcard_given_3rd": 70.4,
+      "p_wildcard": 19.5,
+      "xpts_when_3rd": 3.23,
+      "xgd_when_3rd": -1.04
+    },
+    "PAR": {
+      "name": "Paraguay",
+      "group": "D",
+      "p_3rd": 27.4,
+      "p_wildcard_given_3rd": 67.8,
+      "p_wildcard": 18.6,
+      "xpts_when_3rd": 3.19,
+      "xgd_when_3rd": -1.2
     },
     "CUW": {
       "name": "Curacao",
@@ -430,8 +277,161 @@
       "p_3rd": 15.1,
       "p_wildcard_given_3rd": 47.5,
       "p_wildcard": 7.2,
-      "xpts_when_3rd": 2.91,
-      "xgd_when_3rd": -2.61
+      "xpts_when_3rd": 2.92,
+      "xgd_when_3rd": -2.52
+    },
+    "IRN": {
+      "name": "Iran",
+      "group": "G",
+      "p_3rd": 29.8,
+      "p_wildcard_given_3rd": 64.2,
+      "p_wildcard": 19.1,
+      "xpts_when_3rd": 3.13,
+      "xgd_when_3rd": -1.33
+    },
+    "NOR": {
+      "name": "Norway",
+      "group": "I",
+      "p_3rd": 26.4,
+      "p_wildcard_given_3rd": 72.7,
+      "p_wildcard": 19.2,
+      "xpts_when_3rd": 3.29,
+      "xgd_when_3rd": -0.93
+    },
+    "QAT": {
+      "name": "Qatar",
+      "group": "B",
+      "p_3rd": 28.2,
+      "p_wildcard_given_3rd": 66.9,
+      "p_wildcard": 18.9,
+      "xpts_when_3rd": 3.16,
+      "xgd_when_3rd": -1.28
+    },
+    "URU": {
+      "name": "Uruguay",
+      "group": "H",
+      "p_3rd": 22.7,
+      "p_wildcard_given_3rd": 72.2,
+      "p_wildcard": 16.4,
+      "xpts_when_3rd": 3.25,
+      "xgd_when_3rd": -0.89
+    },
+    "FRA": {
+      "name": "France",
+      "group": "I",
+      "p_3rd": 15.6,
+      "p_wildcard_given_3rd": 81.5,
+      "p_wildcard": 12.7,
+      "xpts_when_3rd": 3.43,
+      "xgd_when_3rd": -0.42
+    },
+    "UZB": {
+      "name": "Uzbekistan",
+      "group": "K",
+      "p_3rd": 34.5,
+      "p_wildcard_given_3rd": 56.1,
+      "p_wildcard": 19.4,
+      "xpts_when_3rd": 3.03,
+      "xgd_when_3rd": -1.84
+    },
+    "CRO": {
+      "name": "Croatia",
+      "group": "L",
+      "p_3rd": 28.3,
+      "p_wildcard_given_3rd": 62.5,
+      "p_wildcard": 17.7,
+      "xpts_when_3rd": 3.09,
+      "xgd_when_3rd": -1.5
+    },
+    "SCO": {
+      "name": "Scotland",
+      "group": "C",
+      "p_3rd": 28.8,
+      "p_wildcard_given_3rd": 69.2,
+      "p_wildcard": 19.9,
+      "xpts_when_3rd": 3.21,
+      "xgd_when_3rd": -1.1
+    },
+    "KOR": {
+      "name": "South Korea",
+      "group": "A",
+      "p_3rd": 20.8,
+      "p_wildcard_given_3rd": 75.2,
+      "p_wildcard": 15.6,
+      "xpts_when_3rd": 3.33,
+      "xgd_when_3rd": -0.72
+    },
+    "USA": {
+      "name": "United States",
+      "group": "D",
+      "p_3rd": 24.5,
+      "p_wildcard_given_3rd": 74.2,
+      "p_wildcard": 18.2,
+      "xpts_when_3rd": 3.28,
+      "xgd_when_3rd": -0.93
+    },
+    "AUT": {
+      "name": "Austria",
+      "group": "J",
+      "p_3rd": 28.3,
+      "p_wildcard_given_3rd": 66.3,
+      "p_wildcard": 18.7,
+      "xpts_when_3rd": 3.16,
+      "xgd_when_3rd": -1.28
+    },
+    "CIV": {
+      "name": "Ivory Coast",
+      "group": "E",
+      "p_3rd": 29.0,
+      "p_wildcard_given_3rd": 76.7,
+      "p_wildcard": 22.2,
+      "xpts_when_3rd": 3.38,
+      "xgd_when_3rd": -0.62
+    },
+    "ESP": {
+      "name": "Spain",
+      "group": "H",
+      "p_3rd": 9.9,
+      "p_wildcard_given_3rd": 83.7,
+      "p_wildcard": 8.3,
+      "xpts_when_3rd": 3.48,
+      "xgd_when_3rd": -0.12
+    },
+    "ENG": {
+      "name": "England",
+      "group": "L",
+      "p_3rd": 4.6,
+      "p_wildcard_given_3rd": 86.6,
+      "p_wildcard": 4.0,
+      "xpts_when_3rd": 3.52,
+      "xgd_when_3rd": 0.18
+    },
+    "BEL": {
+      "name": "Belgium",
+      "group": "G",
+      "p_3rd": 10.1,
+      "p_wildcard_given_3rd": 83.0,
+      "p_wildcard": 8.4,
+      "xpts_when_3rd": 3.43,
+      "xgd_when_3rd": -0.26
+    },
+    "JPN": {
+      "name": "Japan",
+      "group": "F",
+      "p_3rd": 17.0,
+      "p_wildcard_given_3rd": 79.1,
+      "p_wildcard": 13.5,
+      "xpts_when_3rd": 3.38,
+      "xgd_when_3rd": -0.56
+    },
+    "ARG": {
+      "name": "Argentina",
+      "group": "J",
+      "p_3rd": 8.5,
+      "p_wildcard_given_3rd": 84.0,
+      "p_wildcard": 7.2,
+      "xpts_when_3rd": 3.46,
+      "xgd_when_3rd": -0.16
     }
   }
 }

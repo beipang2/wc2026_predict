@@ -23,6 +23,43 @@ from models.ratings import load_teams
 DATA_DIR = Path(__file__).parent.parent / "data"
 RESULTS_DIR = Path(__file__).parent.parent / "results"
 
+# Annex C: which groups are eligible for each WC match slot
+WC_SLOT_CONSTRAINTS: dict[int, frozenset[str]] = {
+    74: frozenset("ABCDF"),
+    77: frozenset("CDFGH"),
+    79: frozenset("CEFHI"),
+    80: frozenset("EHIJK"),
+    81: frozenset("BEFIJ"),
+    82: frozenset("AEHIJ"),
+    85: frozenset("EFGIJ"),
+    87: frozenset("DEIJL"),
+}
+
+
+def _assign_wc_slots(wc_groups: list[str]) -> dict[int, str]:
+    """Assign 8 wildcard groups to Annex C slot IDs via backtracking."""
+    slots = list(WC_SLOT_CONSTRAINTS.keys())
+    group_set = set(wc_groups)
+    assignment: dict[int, str] = {}
+    used: set[str] = set()
+
+    def backtrack(idx: int) -> bool:
+        if idx == len(slots):
+            return True
+        slot = slots[idx]
+        for grp in sorted(WC_SLOT_CONSTRAINTS[slot] & group_set - used):
+            assignment[slot] = grp
+            used.add(grp)
+            if backtrack(idx + 1):
+                return True
+            del assignment[slot]
+            used.remove(grp)
+        return False
+
+    backtrack(0)
+    return assignment
+
+
 BRACKET_TREE = {
     "qf": [(89, 90), (93, 94), (91, 92), (95, 96)],
     "sf": [(0, 1), (2, 3)],
@@ -38,22 +75,24 @@ def resolve_bracket(gs: dict, wc: dict) -> dict[str, str]:
         slot_map[f"1{gid}"] = ranked[0][0]
         slot_map[f"2{gid}"] = ranked[1][0]
 
-    top2 = set()
-    for gid, data in gs.items():
-        ranked = sorted(data["teams"].items(), key=lambda x: x[1]["p_advance"], reverse=True)
-        top2.update(code for code, _ in ranked[:2])
+    top2 = set(slot_map.values())
 
+    # Top-8 wildcards by p_wildcard, excluding teams already advancing as 1st/2nd
     wc_teams = sorted(wc["teams"].items(), key=lambda x: x[1]["p_wildcard"], reverse=True)
-    group_wc: dict[str, str] = {}
+    top8: list[tuple[str, str]] = []  # (code, group)
     for code, d in wc_teams:
-        if code in top2:
-            continue
-        grp = d.get("group", "?")
-        if grp not in group_wc:
-            group_wc[grp] = code
+        if code not in top2:
+            top8.append((code, d.get("group", "?")))
+        if len(top8) == 8:
+            break
 
-    for grp, code in group_wc.items():
-        slot_map[f"WC-{grp}"] = code
+    # Use Annex C to assign wildcard groups to match slots dynamically
+    wc_groups = [grp for _, grp in top8]
+    group_to_code = {grp: code for code, grp in top8}
+    slot_assignment = _assign_wc_slots(wc_groups)  # {slot_id: group}
+
+    for slot_id, grp in slot_assignment.items():
+        slot_map[f"WC-{slot_id}"] = group_to_code[grp]
 
     return slot_map
 

@@ -69,8 +69,9 @@
     "fifa_rank": 4,
     "elo": 1935,
     "notes": "Ancelotti coach (1st WC). 5th CONMEBOL qualifying (6 losses in 18). Rodrygo confirmed OUT (ACL+meniscus Mar 2026). Estevao confirmed OUT (hamstring Apr vs Man Utd). Neymar doubtful G1 - grade 2 calf, hasn't played since May 17, MRI Jun 8 'within parameters'. Vinicius + Raphinha + Endrick remain. 2-1 Egypt (scrappy, Marquinhos error, Endrick winner sub). Two starting-caliber wingers gone.",
-    "form_attack": 0.87,
-    "form_defense": 1.0
+    "form_attack": 0.83,
+    "form_defense": 1.0,
+    "form": 0.97
   },
   "MAR": {
     "name": "Morocco",
@@ -134,7 +135,7 @@
     "fifa_rank": 12,
     "elo": 1905,
     "notes": "Nagelsmann 2.5yr. Wirtz (Liverpool) peak - 2G+2A vs Switzerland. Musiala fit - recovered from fibula fracture (Club WC), confirmed squad. Gnabry out (adductor). ter Stegen out (thigh). Neuer 40 confirmed No.1, missed warm-ups (calf) but expected fit. Warm-ups: 4-0 Finland, 2-1 USA. Dominant group-stage picture.",
-    "form": 1.08
+    "form": 1.05
   },
   "ECU": {
     "name": "Ecuador",
@@ -182,7 +183,7 @@
     "fifa_rank": 32,
     "elo": 1645,
     "notes": "Defensively disciplined. Struggle converting chances. Lost 0-5 Belgium June warm-up.",
-    "form": 0.97
+    "form": 0.9
   },
   "SWE": {
     "name": "Sweden",
@@ -230,7 +231,7 @@
     "fifa_rank": 6,
     "elo": 1945,
     "notes": "EURO 2024 champions. De la Fuente 12yr Spanish FA. Yamal HAMSTRING (since Apr 22) - sat out Iraq friendly, De la Fuente expects fit Jun 15 opener vs Cape Verde. Rodri in squad but ACL return, not dominant. Nico Williams hamstring doubt. Merino stress fracture surgery Feb, uncertain. Fermin Lopez out (broken foot). Dani Olmo fitness doubts. Carvajal out. Beat Peru 3-1 Jun 8, drew Iraq 1-1 Jun 4 (no Yamal). Depth still exceptional.",
-    "form": 1.05
+    "form": 1.02
   },
   "URU": {
     "name": "Uruguay",
@@ -254,7 +255,7 @@
     "fifa_rank": 69,
     "elo": 1578,
     "notes": "First ever WC. Bubista 6yr coach (CAF Coach of Year 2025). Topped CAF group containing Cameroon unbeaten (7W, unbeaten at home, 0 home goals conceded). AFCON 2023 QF. Logan Costa (Villarreal CB) ACL - only 13 mins football since Jul 2025. Beat Serbia 3-0 warm-up. Livramento (Casa Pia) 4 qualifying goals.",
-    "form": 1.06
+    "form": 1.0
   },
   "FRA": {
     "name": "France",
@@ -262,7 +263,7 @@
     "fifa_rank": 2,
     "elo": 1985,
     "notes": "Deschamps final tournament. Dembele Ballon d'Or (35G, 2nd UCL May 2026). Saliba/Tchouameni elite defensive spine. Mbappe THIGH INJURY (missed La Liga run-in, doubtful sharpness G1). Lost 1-2 Ivory Coast (Jun 4) - transition vulnerability real. Qualifying vs Ukraine/Iceland/Azerbaijan only.",
-    "form": 1.05
+    "form": 1.02
   },
   "SEN": {
     "name": "Senegal",
@@ -326,15 +327,14 @@
     "fifa_rank": 8,
     "elo": 1890,
     "notes": "NL 2025 winners. Qualifying +28 GD, 9-1 Armenia. Joao Neves (22, PSG, UCL winner) + Vitinha elite midfield. Bruno Fernandes POTT. Ronaldo 41 (squad, started Chile, half-time sub). Leao red card Chile friendly = DOES NOT CARRY OVER to WC (FIFA friendly rules) - available for opener. Diogo Jota passed away (car accident) - squad tribute. Joao Felix + Pedro Neto fit. Won 2-1 Chile (10 men). Martinez 3yr continuity.",
-    "form": 1.13
+    "form": 1.11
   },
   "COL": {
     "name": "Colombia",
     "confederation": "CONMEBOL",
     "fifa_rank": 11,
     "elo": 1800,
-    "notes": "Copa America 2024 final (28 games unbeaten, beat Brazil + Uruguay en route). Luis Diaz (Bayern, Bundesliga winner) peak form. James Rodriguez 34 creative anchor. Arias/Rios supporting cast. Ospina 37 GK concern. 3rd CONMEBOL qualifying. Lorenzo 4yr continuity. Beat Jordan 2-0 warm-up.",
-    "form": 1.08
+    "notes": "Copa America 2024 final (28 games unbeaten, beat Brazil + Uruguay en route). Luis Diaz (Bayern, Bundesliga winner) peak form. James Rodriguez 34 creative anchor. Arias/Rios supporting cast. Ospina 37 GK concern. 3rd CONMEBOL qualifying. Lorenzo 4yr continuity. Beat Jordan 2-0 warm-up."
   },
   "UZB": {
     "name": "Uzbekistan",
@@ -358,7 +358,7 @@
     "fifa_rank": 3,
     "elo": 1960,
     "notes": "Tuchel (Jan 2025). Kane 36 Bundesliga goals this season. Bellingham (22) + Saka (24) + Rice (27) all simultaneously at peak. Rashford revived at Barcelona (8G+7A). 100% qualifying record, 0 goals conceded. Palmer/Foden/TAA snubbed - conviction over reputation. 1-0 New Zealand, 0-0 Costa Rica (load mgmt) June.",
-    "form": 1.08
+    "form": 1.03
   },
   "CRO": {
     "name": "Croatia",

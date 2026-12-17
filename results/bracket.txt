@@ -4,98 +4,98 @@
                                                                            
   GA    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Mexico                      42.0    31.1    18.6     8.3     73.1  
-  2nd   South Korea                 38.6    32.1    19.5     9.7     70.7  
-  3rd   Czechia *WC                 14.0    23.6    34.1    28.4     37.6  
-  4th   South Africa                 5.4    13.2    27.7    53.6     18.6  
+  1st   Mexico                      43.8    30.0    17.9     8.3     73.8  
+  2nd   South Korea                 35.9    32.8    20.6    10.6     68.8  
+  3rd   Czechia *WC                 14.5    23.8    33.8    27.9     38.3  
+  4th   South Africa                 5.8    13.4    27.6    53.2     19.2  
                                                                            
                                                                            
   GB    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Switzerland                 36.4    28.2    20.9    14.5     64.6  
-  2nd   Canada                      32.4    28.1    22.8    16.8     60.5  
-  3rd   Bosnia & Herzegovina        17.4    23.1    28.5    31.1     40.5  
-  4th   Qatar                       13.8    20.6    27.9    37.7     34.4  
+  1st   Switzerland                 36.4    28.2    20.9    14.5     64.7  
+  2nd   Canada                      32.4    28.2    22.8    16.6     60.6  
+  3rd   Bosnia & Herzegovina        17.1    23.1    28.5    31.3     40.3  
+  4th   Qatar                       14.0    20.4    27.9    37.7     34.4  
                                                                            
                                                                            
   GC    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Brazil                      50.4    26.9    15.5     7.3     77.3  
-  2nd   Scotland                    22.7    29.6    27.7    20.0     52.3  
-  3rd   Morocco *WC                 19.6    27.9    29.6    22.9     47.5  
-  4th   Haiti                        7.4    15.6    27.3    49.8     22.9  
+  1st   Brazil                      49.5    27.2    15.7     7.7     76.6  
+  2nd   Morocco                     22.0    28.3    28.0    21.8     50.3  
+  3rd   Scotland *WC                20.3    27.8    28.7    23.2     48.1  
+  4th   Haiti                        8.3    16.8    27.6    47.3     25.1  
                                                                            
                                                                            
   GD    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Turkey                      39.0    27.3    19.8    14.0     66.3  
-  2nd   United States               26.7    27.2    24.7    21.4     53.9  
-  3rd   Australia                   19.0    23.8    27.5    29.8     42.7  
-  4th   Paraguay                    15.3    21.8    28.0    34.9     37.1  
+  1st   Turkey                      36.2    27.3    21.0    15.4     63.5  
+  2nd   United States               28.0    26.8    24.4    20.8     54.8  
+  3rd   Australia *WC               19.7    24.1    27.0    29.2     43.8  
+  4th   Paraguay                    16.0    21.8    27.6    34.6     37.8  
                                                                            
                                                                            
   GE    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Germany                     52.0    29.0    16.4     2.5     81.0  
-  2nd   Ivory Coast                 27.1    35.6    30.4     6.9     62.7  
-  3rd   Ecuador *WC                 20.0    31.5    38.4    10.1     51.5  
-  4th   Curacao                      0.9     3.9    14.7    80.5      4.8  
+  1st   Germany                     47.8    30.5    18.3     3.4     78.3  
+  2nd   Ivory Coast                 30.1    34.8    28.2     6.9     64.9  
+  3rd   Ecuador *WC                 21.0    30.6    38.2    10.2     51.6  
+  4th   Curacao                      1.0     4.1    15.3    79.6      5.1  
                                                                            
                                                                            
   GF    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Japan                       45.1    27.8    17.3     9.9     72.8  
-  2nd   Netherlands                 28.4    29.5    24.6    17.5     57.9  
-  3rd   Sweden                      13.3    21.4    29.2    36.1     34.7  
-  4th   Tunisia                     13.3    21.3    28.9    36.5     34.5  
+  1st   Japan                       45.1    28.8    17.0     9.0     73.9  
+  2nd   Netherlands                 31.7    30.9    22.8    14.6     62.6  
+  3rd   Sweden *WC                  12.8    21.4    30.7    35.2     34.2  
+  4th   Tunisia                     10.4    18.9    29.5    41.2     29.3  
                                                                            
                                                                            
   GG    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Belgium                     63.6    22.4     9.9     4.1     86.0  
-  2nd   Egypt                       14.8    28.9    29.8    26.6     43.6  
-  3rd   Iran *WC                    13.7    28.4    30.6    27.3     42.1  
-  4th   New Zealand                  8.0    20.3    29.7    42.0     28.3  
+  1st   Belgium                     63.1    22.3    10.3     4.4     85.3  
+  2nd   Iran                        14.8    29.1    29.9    26.2     44.0  
+  3rd   Egypt *WC                   14.5    28.5    30.3    26.7     43.0  
+  4th   New Zealand                  7.6    20.1    29.6    42.7     27.7  
                                                                            
                                                                            
   GH    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Spain                       61.3    25.7    10.0     3.0     87.0  
-  2nd   Uruguay                     25.5    38.9    24.4    11.2     64.4  
-  3rd   Cape Verde *WC              10.0    24.4    38.6    27.0     34.4  
-  4th   Saudi Arabia                 3.1    11.1    27.0    58.8     14.2  
+  1st   Spain                       60.6    26.2    10.1     3.1     86.8  
+  2nd   Uruguay                     27.1    39.8    22.5    10.6     66.9  
+  3rd   Cape Verde *WC               8.5    21.8    38.2    31.4     30.3  
+  4th   Saudi Arabia                 3.7    12.2    29.2    54.9     16.0  
                                                                            
                                                                            
   GI    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   France                      50.7    28.2    15.3     5.9     78.9  
-  2nd   Norway                      28.2    33.2    25.7    13.0     61.3  
-  3rd   Senegal *WC                 16.9    27.2    34.1    21.8     44.2  
-  4th   Iraq                         4.2    11.5    25.0    59.3     15.7  
+  1st   France                      49.9    27.7    15.7     6.7     77.6  
+  2nd   Norway                      27.0    32.1    26.1    14.7     59.2  
+  3rd   Senegal *WC                 18.1    27.6    32.5    21.8     45.7  
+  4th   Iraq                         5.0    12.5    25.7    56.8     17.5  
                                                                            
                                                                            
   GJ    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Argentina                   66.2    21.6     8.9     3.4     87.8  
-  2nd   Austria                     17.9    34.8    27.5    19.7     52.8  
-  3rd   Algeria                      8.5    22.5    32.2    36.8     31.0  
-  4th   Jordan                       7.4    21.1    31.4    40.1     28.5  
+  1st   Argentina                   67.4    20.8     8.5     3.2     88.2  
+  2nd   Austria                     16.6    34.1    28.1    21.2     50.7  
+  3rd   Algeria                      8.7    23.4    32.1    35.9     32.0  
+  4th   Jordan                       7.4    21.7    31.2    39.7     29.0  
                                                                            
                                                                            
   GK    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   Portugal                    59.4    28.7     9.1     2.7     88.2  
-  2nd   Colombia                    31.8    42.4    18.3     7.4     74.3  
-  3rd   Uzbekistan *WC               4.6    15.2    37.0    43.2     19.8  
-  4th   DR Congo                     4.1    13.6    35.6    46.7     17.7  
+  1st   Portugal                    62.0    25.7     9.3     3.0     87.7  
+  2nd   Colombia                    26.9    40.3    22.1    10.7     67.2  
+  3rd   Uzbekistan                   5.9    17.6    34.7    41.8     23.5  
+  4th   DR Congo                     5.2    16.4    33.9    44.5     21.6  
                                                                            
                                                                            
   GL    Team                        1st%    2nd%    3rd%    4th%     Adv%  
  ───────────────────────────────────────────────────────────────────────── 
-  1st   England                     80.9    14.5     3.7     1.0     95.3  
-  2nd   Croatia                     11.2    41.7    29.0    18.1     52.9  
-  3rd   Ghana                        4.6    24.2    34.7    36.5     28.8  
-  4th   Panama                       3.3    19.6    32.6    44.5     22.9  
+  1st   England                     77.8    16.4     4.6     1.2     94.2  
+  2nd   Croatia                     12.9    40.5    28.7    18.0     53.4  
+  3rd   Ghana                        5.4    23.9    34.3    36.4     29.3  
+  4th   Panama                       3.9    19.2    32.5    44.4     23.1  
                                                                            
 
 ══ WILDCARDS — best 8 of 12 third-place teams  (50,000 simulations) ══
@@ -103,55 +103,55 @@
                                                                                       
   #     Grp    Team                        P(3rd)     P(WC)    P(WC|3rd)    xPts@3rd  
  ──────────────────────────────────────────────────────────────────────────────────── 
-  1     E      Ecuador  ✓                   38.4%     27.7%        72.2%        3.31  
-  2     H      Cape Verde  ✓                38.5%     23.8%        61.8%        3.11  
-  3     E      Ivory Coast ~top2            30.4%     23.2%        76.4%        3.37  
-  4     I      Senegal  ✓                   33.5%     22.9%        68.4%        3.22  
-  5     A      Czechia  ✓                   34.4%     22.6%        65.6%        3.17  
-  6     C      Morocco  ✓                   29.9%     20.8%        69.7%        3.23  
-  7     F      Tunisia  ✓                   29.9%     20.2%        67.5%        3.19  
-  8     K      Uzbekistan  ✓                36.8%     19.9%        54.1%         3.0  
-  9     G      Iran  ✓                      30.6%     19.8%        64.8%        3.11  
+  1     E      Ecuador  ✓                   37.5%     27.0%        72.0%         3.3  
+  2     H      Cape Verde  ✓                38.8%     23.1%        59.5%        3.09  
+  3     I      Senegal  ✓                   32.2%     22.3%        69.3%        3.23  
+  4     E      Ivory Coast ~top2            29.0%     22.2%        76.7%        3.38  
+  5     A      Czechia  ✓                   33.3%     22.0%        66.0%        3.18  
+  6     F      Sweden  ✓                    30.5%     20.2%        66.1%        3.16  
+  7     C      Scotland  ✓                  28.8%     19.9%        69.2%        3.21  
+  8     G      Egypt  ✓                     30.1%     19.5%        65.0%        3.15  
+  9     C      Morocco ~top2                27.7%     19.5%        70.4%        3.23  
+  10    D      Australia  ✓                 27.2%     19.4%        71.1%        3.24  
                                                                                       
-  10    F      Sweden                       29.1%     19.6%        67.5%        3.18  
-  11    G      Egypt ~top2                  29.9%     19.5%        65.3%        3.14  
-  12    D      Australia                    27.4%     19.5%        71.3%        3.24  
-  13    I      Norway ~top2                 26.0%     19.3%        74.2%        3.29  
-  14    C      Scotland ~top2               27.5%     19.2%        70.1%        3.22  
-  15    B      Bosnia & Herzegovina         28.0%     19.2%        68.4%         3.2  
-  16    B      Qatar                        28.3%     19.1%        67.7%        3.19  
-  17    J      Algeria                      31.8%     19.0%        59.8%        3.08  
-  18    D      Paraguay                     27.7%     18.9%        68.1%        3.19  
-  19    K      DR Congo                     35.7%     18.6%        52.3%        2.98  
-  20    J      Austria ~top2                28.0%     18.5%        66.3%        3.15  
-  21    J      Jordan                       31.6%     18.5%        58.6%        3.05  
-  22    D      United States ~top2          25.0%     18.3%        73.4%        3.26  
-  23    L      Ghana                        35.0%     18.1%        51.8%        2.98  
-  24    F      Netherlands ~top2            24.0%     18.0%        75.1%        3.29  
-  25    H      Uruguay ~top2                24.6%     17.8%        72.4%        3.25  
-  26    G      New Zealand                  29.9%     17.4%        58.3%        3.06  
-  27    L      Croatia ~top2                28.7%     17.4%        60.6%        3.06  
-  28    B      Canada ~top2                 22.8%     17.1%        74.8%        3.31  
-  29    C      Haiti                        27.2%     16.7%        61.4%        3.09  
-  30    L      Panama                       32.7%     16.1%        49.3%        2.93  
-  31    A      South Africa                 27.5%     16.1%        58.5%        3.06  
-  32    B      Switzerland ~top2            20.9%     16.0%        76.8%        3.33  
-  33    D      Turkey ~top2                 19.9%     15.5%        77.7%        3.35  
-  34    A      South Korea ~top2            19.8%     15.2%        76.7%        3.35  
-  35    I      Iraq                         25.3%     14.7%        58.1%        3.07  
-  36    A      Mexico ~top2                 18.4%     14.4%        78.3%        3.36  
-  37    H      Saudi Arabia                 26.9%     14.0%        52.0%        2.98  
-  38    E      Germany ~top2                16.1%     13.7%        85.0%        3.55  
-  39    F      Japan ~top2                  17.0%     13.5%        79.4%        3.37  
-  40    K      Colombia ~top2               18.3%     13.3%        73.0%        3.26  
-  41    I      France ~top2                 15.3%     12.5%        81.7%        3.43  
-  42    C      Brazil ~top2                 15.5%     12.5%        80.7%        3.41  
-  43    H      Spain ~top2                  10.0%      8.3%        83.7%        3.48  
-  44    G      Belgium ~top2                 9.6%      8.0%        83.7%        3.46  
-  45    K      Portugal ~top2                9.2%      7.6%        82.3%        3.45  
-  46    J      Argentina ~top2               8.6%      7.3%        84.8%        3.46  
-  47    E      Curacao                      15.1%      7.2%        47.5%        2.91  
-  48    L      England ~top2                 3.6%      3.2%        88.3%        3.57  
+  11    K      Uzbekistan                   34.5%     19.4%        56.1%        3.03  
+  12    B      Bosnia & Herzegovina         28.3%     19.3%        68.3%        3.21  
+  13    I      Norway ~top2                 26.4%     19.2%        72.7%        3.29  
+  14    G      Iran ~top2                   29.8%     19.1%        64.2%        3.13  
+  15    F      Tunisia                      29.6%     19.0%        64.2%        3.14  
+  16    J      Algeria                      31.9%     18.9%        59.2%        3.07  
+  17    B      Qatar                        28.2%     18.9%        66.9%        3.16  
+  18    K      DR Congo                     34.2%     18.8%        54.9%        3.03  
+  19    J      Austria ~top2                28.3%     18.7%        66.3%        3.16  
+  20    L      Ghana                        34.8%     18.6%        53.5%        3.01  
+  21    D      Paraguay                     27.4%     18.6%        67.8%        3.19  
+  22    D      United States ~top2          24.5%     18.2%        74.2%        3.28  
+  23    J      Jordan                       31.4%     18.1%        57.7%        3.04  
+  24    G      New Zealand                  30.0%     17.7%        58.8%        3.06  
+  25    L      Croatia ~top2                28.3%     17.7%        62.5%        3.09  
+  26    F      Netherlands ~top2            22.9%     17.2%        75.2%        3.29  
+  27    C      Haiti                        27.9%     17.1%        61.2%         3.1  
+  28    B      Canada ~top2                 22.5%     16.8%        74.7%         3.3  
+  29    L      Panama                       32.3%     16.6%        51.4%        2.96  
+  30    A      South Africa                 27.9%     16.4%        58.8%        3.07  
+  31    H      Uruguay ~top2                22.7%     16.4%        72.2%        3.25  
+  32    B      Switzerland ~top2            21.0%     16.2%        76.8%        3.32  
+  33    D      Turkey ~top2                 20.8%     16.1%        77.3%        3.34  
+  34    K      Colombia ~top2               22.0%     15.6%        71.1%        3.23  
+  35    A      South Korea ~top2            20.8%     15.6%        75.2%        3.33  
+  36    E      Germany ~top2                18.5%     15.4%        83.2%        3.53  
+  37    I      Iraq                         25.8%     15.1%        58.5%        3.07  
+  38    H      Saudi Arabia                 28.7%     15.1%        52.8%        2.99  
+  39    A      Mexico ~top2                 18.0%     14.1%        78.2%        3.35  
+  40    F      Japan ~top2                  17.0%     13.5%        79.1%        3.38  
+  41    I      France ~top2                 15.6%     12.7%        81.5%        3.43  
+  42    C      Brazil ~top2                 15.6%     12.5%        80.0%         3.4  
+  43    G      Belgium ~top2                10.1%      8.4%        83.0%        3.43  
+  44    H      Spain ~top2                   9.9%      8.3%        83.7%        3.48  
+  45    K      Portugal ~top2                9.3%      7.6%        81.8%        3.43  
+  46    E      Curacao                      15.1%      7.2%        47.5%        2.92  
+  47    J      Argentina ~top2               8.5%      7.2%        84.0%        3.46  
+  48    L      England ~top2                 4.6%      4.0%        86.6%        3.52  
                                                                                       
 
 ══ KNOCKOUT STAGE  (50,000 simulations) ══
@@ -159,39 +159,39 @@
                                                                                
   #     Team                         R32%     R16%      QF%      SF%     Win%  
  ───────────────────────────────────────────────────────────────────────────── 
-  1     England                      88.0     63.1     40.9     24.7     14.5  
-  2     France                       82.5     49.1     35.5     21.8     12.6  
-  3     Portugal                     68.4     55.0     33.9     19.5     11.1  
-  4     Argentina                    70.0     53.6     32.5     18.4     10.4  
-  5     Spain                        74.5     48.9     31.1     17.3      9.5  
-  6     Germany                      76.8     39.8     27.3     16.1      8.7  
-  7     Belgium                      81.4     53.4     27.4     13.5      6.5  
-  8     Colombia                     74.3     34.2     18.7      8.6      3.8  
+  1     France                       79.3     47.9     34.4     21.5     12.3  
+  2     Portugal                     77.8     61.1     36.4     21.4     12.2  
+  3     England                      83.2     57.7     36.3     21.0     12.1  
+  4     Argentina                    70.5     53.7     33.4     19.9     11.6  
+  5     Spain                        73.9     51.1     31.7     17.7      9.5  
+  6     Germany                      83.1     42.3     28.3     16.4      8.7  
+  7     Belgium                      61.8     41.4     22.8     11.7      5.8  
+  8     Japan                        64.7     41.2     16.7      8.0      3.5  
                                                                                
-  9     Japan                        64.7     41.4     16.5      7.7      3.2  
-  10    Brazil                       61.0     31.3     14.3      6.8      3.1  
-  11    Norway                       52.5     28.9     13.6      6.7      3.0  
-  12    Ivory Coast                  47.5     24.0     10.6      4.7      2.1  
-  13    Turkey                       74.8     33.9     13.9      5.4      2.0  
-  14    Senegal                      31.6     20.6      9.1      3.7      1.6  
-  15    Uruguay                      30.0     18.0      7.6      3.0      1.1  
-  16    South Korea                  62.5     28.1      8.6      3.3      1.0  
-  17    Ecuador                      51.3     17.7      7.6      2.9      1.0  
-  18    Mexico                       48.7     15.7      6.3      2.3      0.8  
-  19    Netherlands                  39.0     15.8      5.9      2.2      0.8  
-  20    United States                60.8     18.9      6.9      2.3      0.7  
-  21    Scotland                     35.3     17.5      4.8      1.6      0.5  
-  22    Austria                      25.5     10.7      4.3      1.4      0.5  
-  23    Switzerland                  56.5     14.8      4.7      1.4      0.4  
-  24    Morocco                      23.2      6.5      2.8      0.9      0.2  
-  25    Canada                       37.5     13.0      2.7      0.8      0.2  
-  26    Egypt                        39.2      9.4      2.8      0.7      0.2  
-  27    Algeria                      43.5      9.6      2.6      0.6      0.2  
-  28    Czechia                      18.6      6.5      1.4      0.3      0.1  
-  29    Cape Verde                   17.5      4.7      1.7      0.5      0.1  
-  30    Croatia                      25.7      6.3      1.9      0.5      0.1  
-  31    Bosnia & Herzegovina         25.2      6.3      1.3      0.2      0.0  
-  32    Uzbekistan                   12.0      3.5      0.8      0.2      0.0  
+  9     Brazil                       59.5     30.0     14.2      6.6      3.1  
+  10    Norway                       50.4     27.3     13.4      6.3      3.0  
+  11    Ivory Coast                  49.6     25.6     12.0      5.6      2.5  
+  12    Colombia                     68.2     28.5     13.8      5.9      2.4  
+  13    Turkey                       66.1     27.3     11.7      4.5      1.8  
+  14    Senegal                      38.2     22.0      9.8      4.1      1.6  
+  15    Ecuador                      50.7     19.1      8.5      3.3      1.3  
+  16    Uruguay                      29.5     17.4      7.7      3.0      1.2  
+  17    South Korea                  60.7     27.0      8.4      3.3      1.1  
+  18    Mexico                       49.3     17.5      7.3      2.8      1.0  
+  19    Netherlands                  40.5     17.0      6.8      2.6      1.0  
+  20    United States                60.3     19.0      7.3      2.6      0.9  
+  21    Austria                      26.1     12.0      4.7      1.6      0.5  
+  22    Switzerland                  54.8     15.6      5.0      1.6      0.5  
+  23    Morocco                      35.3     17.7      5.0      1.8      0.5  
+  24    Australia                    22.2     11.7      3.9      1.2      0.4  
+  25    Scotland                     20.7      6.4      2.7      0.9      0.3  
+  26    Canada                       39.3     14.1      3.3      0.9      0.2  
+  27    Iran                         39.7      9.9      3.0      0.8      0.2  
+  28    Egypt                        45.2     11.6      3.3      0.9      0.2  
+  29    Sweden                       33.9      9.3      2.7      0.7      0.2  
+  30    Czechia                      16.9      3.4      1.1      0.2      0.1  
+  31    Cape Verde                   16.8      5.6      1.6      0.4      0.1  
+  32    Croatia                      31.8      8.4      2.7      0.7      0.1  
                                                                                
 
 ══ PREDICTED BRACKET  (50,000 simulations) ══
@@ -199,68 +199,68 @@ Winner shown for each match based on simulation probabilities.
 
 ── ROUND OF 32 ──
   #73  South Korea              vs  Canada                    →  South Korea              
-62%
-  #74  Germany                  vs  Morocco                   →  Germany                  
-77%
-  #75  Japan                    vs  Scotland                  →  Japan                    
+61%
+  #74  Germany                  vs  Czechia                   →  Germany                  
+83%
+  #75  Japan                    vs  Morocco                   →  Japan                    
 65%
   #76  Brazil                   vs  Netherlands               →  Brazil                   
-61%
-  #77  France                   vs  Cape Verde                →  France                   
-82%
+60%
+  #77  France                   vs  Scotland                  →  France                   
+79%
   #78  Ivory Coast              vs  Norway                    →  Norway                   
-52%
+50%
   #79  Mexico                   vs  Ecuador                   →  Ecuador                  
 51%
-  #80  England                  vs  Uzbekistan                →  England                  
-88%
-  #81  Turkey                   vs  Bosnia & Herzegovina      →  Turkey                   
-75%
-  #82  Belgium                  vs  Czechia                   →  Belgium                  
-81%
+  #80  England                  vs  Cape Verde                →  England                  
+83%
+  #81  Turkey                   vs  Sweden                    →  Turkey                   
+66%
+  #82  Belgium                  vs  Senegal                   →  Belgium                  
+62%
   #83  Colombia                 vs  Croatia                   →  Colombia                 
-74%
+68%
   #84  Spain                    vs  Austria                   →  Spain                    
 74%
-  #85  Switzerland              vs  Algeria                   →  Switzerland              
-56%
+  #85  Switzerland              vs  Egypt                     →  Switzerland              
+55%
   #86  Argentina                vs  Uruguay                   →  Argentina                
 70%
-  #87  Portugal                 vs  Senegal                   →  Portugal                 
-68%
-  #88  United States            vs  Egypt                     →  United States            
-61%
+  #87  Portugal                 vs  Australia                 →  Portugal                 
+78%
+  #88  United States            vs  Iran                      →  United States            
+60%
 
 ── ROUND OF 16 ──
   #89  Germany                  vs  France                    →  France                   
-55%
+53%
   #90  South Korea              vs  Japan                     →  Japan                    
 60%
   #91  Brazil                   vs  Norway                    →  Brazil                   
 52%
   #92  Ecuador                  vs  England                   →  England                  
-78%
+75%
   #93  Colombia                 vs  Spain                     →  Spain                    
-59%
+64%
   #94  Turkey                   vs  Belgium                   →  Belgium                  
-61%
+60%
   #95  Argentina                vs  United States             →  Argentina                
 74%
   #96  Switzerland              vs  Portugal                  →  Portugal                 
-79%
+80%
 
 ── QUARTER-FINALS ──
-  France                   vs  Japan                     →  France                   68%
-  Spain                    vs  Belgium                   →  Spain                    53%
-  Brazil                   vs  England                   →  England                  74%
-  Argentina                vs  Portugal                  →  Portugal                 51%
+  France                   vs  Japan                     →  France                   67%
+  Spain                    vs  Belgium                   →  Spain                    58%
+  Brazil                   vs  England                   →  England                  72%
+  Argentina                vs  Portugal                  →  Portugal                 52%
 
 ── SEMI-FINALS ──
-  France                   vs  Spain                     →  France                   56%
-  England                  vs  Portugal                  →  England                  56%
+  France                   vs  Spain                     →  France                   55%
+  England                  vs  Portugal                  →  Portugal                 50%
 
 ── FINAL ──
-  France                   vs  England                   →  England                  54%
+  France                   vs  Portugal                  →  France                   50%
 
-  🏆  CHAMPION: England
+  🏆  CHAMPION: France
 
